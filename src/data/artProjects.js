@@ -46,7 +46,7 @@ export const artProjects = [
     slug: 'commune',
     title: 'КНИГА «КАК СОЗДАТЬ СВОЮ КОММУНУ»',
     image: 'commune1.webp',
-    gallery: ['commune1.webp','commune2.webp','commune3.webp','commune4.webp','commune5.webp'],
+    gallery: ['commune1.webp','commune2.webp','commune3.webp','commune4.webp','commune5.webp','commune6.webp'],
     imageAlt: 'Книга «Как создать свою коммуну»',
     category: 'Иллюсттрация',
     year: '2025',
