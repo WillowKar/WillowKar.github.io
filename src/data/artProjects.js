@@ -33,7 +33,7 @@ export const artProjects = [
   {
     slug: 'inktober',
     title: 'ИНКТОБЕР 2026',
-    image: 'window.webp',            // ← путь к картинке
+    image: '/src/assets/art/inktober/window.webp?v=2', // cache-bust: файл недавно добавлен
     gallery: ['1.webp', '2.webp', '3.webp', '4.webp', '5.webp', '6.webp'],
     imageAlt: 'Inktober изображения',
     category: 'графика',
