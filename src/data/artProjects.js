@@ -43,7 +43,7 @@ export const artProjects = [
     format: 'portrait',
   },
   {
-    slug: 'Книга «Как создать свою коммуну»',
+    slug: 'commune',
     title: 'КНИГА «КАК СОЗДАТЬ СВОЮ КОММУНУ»',
     image: 'commune1.webp',
     gallery: ['commune1.webp','commune2.webp','commune3.webp','commune4.webp','commune5.webp'],
@@ -54,7 +54,7 @@ export const artProjects = [
     format: 'landscape',
   },
   {
-    slug: 'Зин «Костры»',
+    slug: 'fire',
     title: 'ЗИН «КОСТРЫ»',
     image: 'fire1.webp',
     gallery: ['fire1.webp','fire2.webp','fire3.webp','fire4.webp','fire5.webp','fire6.webp'],
@@ -66,7 +66,7 @@ export const artProjects = [
     format: 'square',
   },
   {
-    slug: 'Иллюстрации на свободную тему',
+    slug: 'illustration',
     title: 'ВНЕ БРИФА',
     image: 'image1.webp',
     gallery: ['image2.webp','image3.webp','image4.webp','image5.webp','image6.webp','image7.webp','image8.webp','image9.webp','image10.webp','image111.webp'],
@@ -78,7 +78,7 @@ export const artProjects = [
     format: 'square',
   },
   {
-    slug: 'тату',
+    slug: 'tatoo',
     title: 'ТАТУ-ЭСКИЗЫ НА ЗАКАЗ',
     image: 'tatoo1.webp',
     gallery: ['tatoo2.webp','tatoo3.webp','tatoo4.webp','tatoo5.webp'],
