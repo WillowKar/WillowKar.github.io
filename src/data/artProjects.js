@@ -23,7 +23,8 @@
    category    — категория (например, живопись, куклы, графика)
    year        — год
    description — текст о работе
-   tools       — материалы / программы: ['Procreate', 'акварель']
+   materials   — материалы через запятую: 'бумага, тушь, линер'
+   tools       — программы / инструменты (необязательное поле)
    format      — 'portrait' (вертикальная), 'landscape' (горизонтальная)
                  или 'square' — форма ячейки в сетке
    ========================================================================== */
@@ -49,6 +50,7 @@ export const artProjects = [
     category: '',
     year: '',
     description: '',
+    materials: '', // материалы через запятую
     tools: [],
     format: 'landscape',
   },
@@ -61,6 +63,7 @@ export const artProjects = [
     category: '',
     year: '',
     description: '',
+    materials: '', // материалы через запятую
     tools: [],
     format: 'square',
   },
@@ -73,6 +76,7 @@ export const artProjects = [
     category: '',
     year: '',
     description: '',
+    materials: '', // материалы через запятую
     tools: [],
     format: 'square',
   },
@@ -85,6 +89,7 @@ export const artProjects = [
     category: '',
     year: '',
     description: '',
+    materials: '', // материалы через запятую
     tools: [],
     format: 'landscape',
   },
@@ -97,6 +102,7 @@ export const artProjects = [
     category: '',
     year: '',
     description: '',
+    materials: '', // материалы через запятую
     tools: [],
     format: 'portrait',
   },
