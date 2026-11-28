@@ -121,6 +121,7 @@ function buildModal() {
         <h2 class="case__title" id="case-title"></h2>
         <div class="case__tags tags"></div>
         <div class="case__text"></div>
+        <section class="case__materials" aria-label="Материалы" hidden></section>
         <a class="case__cta" href="/#contact"></a>
       </div>
     </article>`;
@@ -166,6 +167,14 @@ export function initGallery({ kind, items, grid, filters }) {
       .filter(([, v]) => v && v.trim())
       .map(([h, v]) => `${h ? `<h3 class="case__h t-hand">${esc(h)}</h3>` : ''}<p>${esc(v)}</p>`).join('');
     modal.querySelector('.case__text').innerHTML = blocks;
+    const materials = kind === 'art'
+      ? String(p.materials || '').split(',').map(item => item.trim()).filter(Boolean)
+      : [];
+    const materialsBlock = modal.querySelector('.case__materials');
+    materialsBlock.innerHTML = materials.length
+      ? `<h3 class="case__materials-title t-hand">Материалы</h3><ul class="case__materials-list">${materials.map((item, i) => `<li class="case__material" style="--material-i:${i}">${esc(item)}</li>`).join('')}</ul>`
+      : '';
+    materialsBlock.hidden = !materials.length;
     modal.querySelector('.case__cta').innerHTML = `<span>${esc(site.caseCta)}</span><svg viewBox="0 0 120 40" aria-hidden="true"><path d="M3 30 C28 22 54 28 78 18 C92 12 104 14 114 10"/><path d="M101 3 L115 10 L104 21"/></svg>`;
     idx = 0; show(0);
   }

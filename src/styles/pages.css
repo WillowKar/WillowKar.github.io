@@ -122,6 +122,17 @@ html.is-locked { overflow: hidden; }
 .case__tags:empty { display: none; }
 .case__text { font-size: 16px; line-height: 1.65; }
 .case__text p + p, .case__text p + .case__h { margin-top: 18px; }
+.case__materials { align-self: flex-end; width: min(100%, 340px); margin-top: -4px; }
+.case__materials[hidden] { display: none; }
+.case__materials-title { font-size: 24px; margin-bottom: 12px; color: var(--emerald-600); text-align: right; }
+.case__materials-list { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 9px 8px; margin: 0; padding: 0; list-style: none; }
+.case__material {
+  position: relative; padding: 8px 13px 9px; color: var(--ink);
+  background: rgba(236,237,231,.9); border: 1px solid rgba(79,98,92,.18);
+  box-shadow: 0 2px 5px rgba(22,24,23,.08);
+  font: 400 13px/1.2 var(--font-sans); letter-spacing: .015em;
+  transform: rotate(calc((var(--material-i, 0) % 2 - .5) * 2deg));
+}
 .case__h { font-size: 24px; margin-bottom: 6px; color: var(--emerald-600); }
 .case__cta {
   margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: 12px; padding-top: 16px;
