@@ -131,9 +131,11 @@ html.is-locked { overflow: hidden; }
   background: rgba(236,237,231,.9); border: 1px solid rgba(79,98,92,.18);
   box-shadow: 0 2px 5px rgba(22,24,23,.08);
   font: 400 13px/1.2 var(--font-sans); letter-spacing: .015em;
-  transform: rotate(calc((var(--material-i, 0) % 2 - .5) * 2deg));
+
 }
 .case__h { font-size: 24px; margin-bottom: 6px; color: var(--emerald-600); }
+.case__material:nth-child(odd) { transform: rotate(-1deg); }
+.case__material:nth-child(even) { transform: rotate(1deg); }
 .case__cta {
   margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: 12px; padding-top: 16px;
   font: 700 13px/1 var(--font-sans); letter-spacing: .06em; text-transform: uppercase; text-decoration: none; color: var(--ink);
