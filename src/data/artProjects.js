@@ -34,7 +34,7 @@ export const artProjects = [
     slug: 'inktober',
     title: 'ИНКТОБЕР 2026',
     image: 'window.webp',            // ← путь к картинке
-    gallery: [ '1.webp','2.webp','3.webp','4.webp','5.webp','6.webp'],
+    gallery: ['1.webp', '2.webp', '3.webp', '4.webp', '5.webp', '6.webp'],
     imageAlt: 'Inktober изображения',
     category: 'графика',
     year: '2026',
