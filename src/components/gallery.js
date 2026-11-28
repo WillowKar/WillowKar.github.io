@@ -34,7 +34,8 @@ function artAsset(p, value) {
   if (/^(https?:)?\/\//i.test(value) || value.startsWith('/')) return value;
   return `/src/assets/art/${p.slug}/${value.includes('.') ? value : value + '.webp'}`;
 }
-const artSlides = (p) => [p.image, ...(p.gallery || [])].filter(Boolean).map(src => ({ src: artAsset(p, src) }));
+// Обложка карточки (p.image) не входит в карусель: в ней показываем только gallery.
+const artSlides = (p) => (p.gallery || []).filter(Boolean).map(src => ({ src: artAsset(p, src) }));
 
 /* ---------- карточки ---------- */
 function designCard(p, i) {
