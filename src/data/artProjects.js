@@ -68,8 +68,8 @@ export const artProjects = [
   {
     slug: 'illustration',
     title: 'ВНЕ БРИФА',
-    image: 'image1.webp',
-    gallery: ['image2.webp','image3.webp','image4.webp','image5.webp','image6.webp','image7.webp','image8.webp','image9.webp','image10.webp','image11.webp'],
+    image: 'image6.webp',
+    gallery: ['image2.webp','image3.webp','image4.webp','image5.webp','image6.webp','image7.webp','image8.webp'],
     imageAlt: 'Иллюстрации',
     category: 'Графика, Иллюстрация',
     year: '2022-2026',
