@@ -69,7 +69,7 @@ export const artProjects = [
     slug: 'illustration',
     title: 'ВНЕ БРИФА',
     image: 'image1.webp',
-    gallery: ['image2.webp','image3.webp','image4.webp','image5.webp','image6.webp','image7.webp','image8.webp','image9.webp','image10.webp','image111.webp'],
+    gallery: ['image2.webp','image3.webp','image4.webp','image5.webp','image6.webp','image7.webp','image8.webp','image9.webp','image10.webp','image11.webp'],
     imageAlt: 'Иллюстрации',
     category: 'Графика, Иллюстрация',
     year: '2022-2026',
@@ -80,7 +80,7 @@ export const artProjects = [
   {
     slug: 'tatoo',
     title: 'ТАТУ-ЭСКИЗЫ НА ЗАКАЗ',
-    image: 'tatoo1.webp',
+    image: 'tatoo5.webp',
     gallery: ['tatoo1.webp','tatoo2.webp','tatoo3.webp','tatoo4.webp'],
     imageAlt: 'Тату',
     category: 'Графика',
