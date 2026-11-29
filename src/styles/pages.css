@@ -72,7 +72,7 @@
 .grid--art .gcell--portrait .card__media, .grid--art .gcell--portrait .card--empty { aspect-ratio: 3 / 4; }
 .grid--art .gcell--square .card__media, .grid--art .gcell--square .card--empty { aspect-ratio: 1; }
 .grid--art .gcell--landscape .card__media, .grid--art .gcell--landscape .card--empty {
-  aspect-ratio: 2 / 1;
+  aspect-ratio: 3 / 2;
   height: auto;
   min-height: 0;
 }
