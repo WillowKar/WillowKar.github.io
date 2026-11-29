@@ -56,8 +56,8 @@ export const artProjects = [
   {
     slug: 'fire',
     title: 'ЗИН «КОСТРЫ»',
-    image: 'fire1.webp',
-    gallery: ['fire1.webp','fire2.webp','fire3.webp','fire4.webp','fire5.webp','fire6.webp'],
+    image: 'fire1.webp?v=2', // cache-bust: обновлённый URL обложки
+    gallery: ['fire1.webp?v=2','fire2.webp','fire3.webp','fire4.webp','fire5.webp','fire6.webp'],
     imageAlt: 'Зин «Костры»',
     category: 'Иллюстрация',
     year: '2026',
