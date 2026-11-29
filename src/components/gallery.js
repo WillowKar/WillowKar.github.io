@@ -40,7 +40,7 @@ const artSlides = (p) => (p.gallery || []).filter(Boolean).map(src => ({ src: ar
 /* ---------- карточки ---------- */
 function designCard(p, i) {
   const dir = `/src/assets/projects/${p.slug}`;
-  return `<li class="gcell reveal" style="--rd:${(i % 3) * 80}ms" data-skills="${esc((p.skills || []).join('|'))}">
+  return `<li class="gcell reveal" style="--rd:${(i % 3) * 80}ms;--art-order:${i}" data-skills="${esc((p.skills || []).join('|'))}">
     <a class="card" href="/design/${esc(p.slug)}" data-slug="${esc(p.slug)}">
       <figure class="card__media">
         <img src="${dir}/${p.cover}-520.webp" srcset="${dir}/${p.cover}-520.webp 520w, ${dir}/${p.cover}-900.webp 900w"
@@ -59,7 +59,7 @@ function designCard(p, i) {
 function artCard(p, i) {
   const num = String(i + 1).padStart(2, '0');
   if (!p.image) {
-    return `<li class="gcell gcell--${p.format || 'square'} reveal" style="--rd:${(i % 3) * 80}ms">
+    return `<li class="gcell gcell--${p.format || 'square'} reveal" style="--rd:${(i % 3) * 80}ms;--art-order:${i}">
       <div class="card card--empty" aria-label="Пустая ячейка ${num}">
         <span class="empty__num">${num}</span>
         ${site.showPlaceholders ? `<span class="ph">✎ добавьте работу в src/data/artProjects.js</span>` : ''}
@@ -67,7 +67,7 @@ function artCard(p, i) {
       </div>
     </li>`;
   }
-  return `<li class="gcell gcell--${p.format || 'square'} reveal" style="--rd:${(i % 3) * 80}ms">
+  return `<li class="gcell gcell--${p.format || 'square'} reveal" style="--rd:${(i % 3) * 80}ms;--art-order:${i}">
     <a class="card card--art" href="/art/${esc(p.slug)}" data-slug="${esc(p.slug)}">
       <figure class="card__media"><img src="${esc(artAsset(p, p.image))}" loading="lazy" alt="${esc(p.imageAlt || p.title)}"></figure>
       <div class="card__body">
@@ -132,7 +132,15 @@ function buildModal() {
 
 export function initGallery({ kind, items, grid, filters }) {
   const base = `/${kind}/`;
-  grid.innerHTML = items.map(kind === 'design' ? designCard : artCard).join('');
+  if (kind === 'art') {
+    const indexed = items.map((p, i) => ({ p, i }));
+    const left = indexed.filter(({ i }) => i % 2 === 0);
+    const right = indexed.filter(({ i }) => i % 2 === 1);
+    const column = (entries, side) => `<li class="art-column art-column--${side}"><ul class="art-column__list">${entries.map(({ p, i }) => artCard(p, i)).join('')}</ul></li>`;
+    grid.innerHTML = column(left, 'left') + column(right, 'right');
+  } else {
+    grid.innerHTML = items.map(designCard).join('');
+  }
   if (filters) initFilters(filters, grid, items);
 
   const modal = buildModal();
