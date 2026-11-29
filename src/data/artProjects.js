@@ -81,7 +81,7 @@ export const artProjects = [
     slug: 'tatoo',
     title: 'ТАТУ-ЭСКИЗЫ НА ЗАКАЗ',
     image: 'tatoo1.webp',
-    gallery: ['tatoo2.webp','tatoo3.webp','tatoo4.webp','tatoo5.webp'],
+    gallery: ['tatoo1.webp','tatoo2.webp','tatoo3.webp','tatoo4.webp'],
     imageAlt: 'Тату',
     category: 'Графика',
     year: '2024-2026',
