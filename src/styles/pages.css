@@ -62,13 +62,23 @@
 
 /* ART: ровная сетка с предсказуемым порядком и одинаковыми интервалами */
 .grid--art {
-  grid-auto-flow: row;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
   align-items: start;
-  row-gap: clamp(28px, 3vw, 40px);
+  column-gap: clamp(16px, 2vw, 32px);
+  row-gap: 0;
+}
+.grid--art > .art-column { min-width: 0; list-style: none; }
+.art-column__list {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(28px, 3vw, 40px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 .grid--art .gcell { min-width: 0; align-self: start; }
 .grid--art .card { height: auto; }
-.grid--art .gcell--landscape { grid-column: span 2; }
+.grid--art .gcell--landscape { grid-column: auto; }
 .grid--art .gcell--portrait .card__media, .grid--art .gcell--portrait .card--empty { aspect-ratio: 3 / 4; }
 .grid--art .gcell--square .card__media, .grid--art .gcell--square .card--empty { aspect-ratio: 1; }
 .grid--art .gcell--landscape .card__media, .grid--art .gcell--landscape .card--empty {
@@ -174,6 +184,9 @@ html.is-locked { overflow: hidden; }
 }
 @media (max-width: 760px) {
   .grid { grid-template-columns: 1fr; }
+  .grid--art > .art-column,
+  .art-column__list { display: contents; }
+  .grid--art .gcell { order: var(--art-order); }
   .grid--art .gcell--landscape { grid-column: auto; }
   .grid--art .gcell--landscape .card--empty, .grid--art .gcell--landscape .card__media { aspect-ratio: 4 / 3; height: auto; min-height: 0; }
   .phead__inner { min-height: 440px; }
